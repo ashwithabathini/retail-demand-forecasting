@@ -1,0 +1,101 @@
+{
+  "dataset": "M5 Forecasting (Walmart item x store daily unit sales), aggregated to Walmart weeks (Sat-Fri)",
+  "series_total": 30490,
+  "series_sampled": 1800,
+  "weeks": 277,
+  "backtest_weeks": 52,
+  "segment_counts_all": {
+    "long_tail": 18789,
+    "fast_moving": 9366,
+    "event_seasonal": 1196,
+    "new_item": 1139
+  },
+  "segment_counts_sampled": {
+    "long_tail": 600,
+    "fast_moving": 500,
+    "event_seasonal": 400,
+    "new_item": 300
+  },
+  "overall": {
+    "wape_platform": 0.3833841912217167,
+    "wape_seasonal_naive": 0.6830440759658813,
+    "wape_moving_average": 0.3872777223587036,
+    "bias_platform": -0.016990159946850714,
+    "wape_improvement_vs_legacy_bps": 2996.5988474416467
+  },
+  "by_segment": [
+    {
+      "segment": "event_seasonal",
+      "series_weeks": 20800,
+      "actual_units": 212750.0,
+      "wape_platform": 0.3904530980272126,
+      "bias_platform": -0.020615059325732293,
+      "mae_platform": 3.993696952177379,
+      "wape_seasonal_naive": 0.7219694256782532,
+      "bias_seasonal_naive": -0.0674547627568245,
+      "mae_seasonal_naive": 7.3845672607421875,
+      "wape_moving_average": 0.41927263140678406,
+      "bias_moving_average": -0.009944770485162735,
+      "mae_moving_average": 4.288473606109619,
+      "wape_improvement_vs_legacy_bps": 3315.1632765104055
+    },
+    {
+      "segment": "fast_moving",
+      "series_weeks": 26000,
+      "actual_units": 524644.0,
+      "wape_platform": 0.3192852028761306,
+      "bias_platform": -0.009013110685063925,
+      "mae_platform": 6.442733306836334,
+      "wape_seasonal_naive": 0.5766176581382751,
+      "bias_seasonal_naive": -0.02516944892704487,
+      "mae_seasonal_naive": 11.635346412658691,
+      "wape_moving_average": 0.3318940997123718,
+      "bias_moving_average": -0.006905158516019583,
+      "mae_moving_average": 6.6971635818481445,
+      "wape_improvement_vs_legacy_bps": 2573.3245526214455
+    },
+    {
+      "segment": "long_tail",
+      "series_weeks": 31200,
+      "actual_units": 130809.0,
+      "wape_platform": 0.542436113644708,
+      "bias_platform": -0.046111968249177335,
+      "mae_platform": 2.274215563774058,
+      "wape_seasonal_naive": 0.8670809864997864,
+      "bias_seasonal_naive": -0.16060057282447815,
+      "mae_seasonal_naive": 3.6353204250335693,
+      "wape_moving_average": 0.5088430643081665,
+      "bias_moving_average": -0.02051273174583912,
+      "mae_moving_average": 2.133373498916626,
+      "wape_improvement_vs_legacy_bps": 3246.448728550784
+    },
+    {
+      "segment": "new_item",
+      "series_weeks": 15600,
+      "actual_units": 90618.0,
+      "wape_platform": 0.508302163351794,
+      "bias_platform": -0.012625895317580262,
+      "mae_platform": 2.952649066577748,
+      "wape_seasonal_naive": 0.9421638250350952,
+      "bias_seasonal_naive": -0.7871614694595337,
+      "mae_seasonal_naive": 5.472884654998779,
+      "wape_moving_average": 0.457329124212265,
+      "bias_moving_average": -0.03053201362490654,
+      "mae_moving_average": 2.6565544605255127,
+      "wape_improvement_vs_legacy_bps": 4338.616616833012
+    }
+  ],
+  "inventory_foods_at_z1": {
+    "platform": {
+      "fill_rate": 0.972111397774414,
+      "in_stock_week_pct": 0.9645178764897074,
+      "waste_pct_of_ordered": 0.29943963022788705
+    },
+    "seasonal_naive": {
+      "fill_rate": 0.9372264670997318,
+      "in_stock_week_pct": 0.8716351362613551,
+      "waste_pct_of_ordered": 0.41199085834620164
+    }
+  },
+  "foods_series_in_sim": 923
+}
